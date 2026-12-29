@@ -1,0 +1,135 @@
+/**
+ * DÉSACTIVATION GLOBALE DES ANIMATIONS
+ * Pour affichage correct des images
+ */
+
+/* Désactiver toutes les animations */
+*,
+*::before,
+*::after {
+    animation: none !important;
+    transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+/* Garder les transformations simples uniquement */
+.card:hover,
+.product-card:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 10px 30px rgba(0, 133, 62, 0.2) !important;
+}
+
+/* Images stables */
+.card-img-top,
+.product-card .card-img-top,
+img {
+    transform: none !important;
+    animation: none !important;
+}
+
+/* Pas de transformations 3D */
+.parallax-card,
+.parallax-card:hover,
+.parallax-card .card-body,
+.parallax-card .card-img-top {
+    transform: none !important;
+    transform-style: flat !important;
+    perspective: none !important;
+}
+
+/* Badges stables */
+.badge {
+    animation: none !important;
+    transform: none !important;
+}
+
+/* Prix stables */
+.product-price {
+    animation: none !important;
+    filter: none !important;
+    color: #00853E !important;
+    background: transparent !important;
+    -webkit-text-fill-color: #00853E !important;
+}
+
+/* Boutons sans animations */
+.btn,
+.btn-success,
+.btn-holographic {
+    animation: none !important;
+}
+
+/* Stats sans animations */
+.stat-number {
+    animation: none !important;
+}
+
+/* Hero section stable */
+.hero-section::before {
+    animation: none !important;
+}
+
+.hero-section h1 {
+    animation: none !important;
+}
+
+/* Mission cards stable */
+.mission-card:hover .mission-icon {
+    transform: none !important;
+}
+
+/* Form controls simples */
+.form-control:focus {
+    transform: none !important;
+}
+
+/* Hero section - désactiver parallax */
+.hero-section {
+    background-attachment: scroll !important;
+}
+
+/* Cartes produits - images stables */
+.card img,
+.product-card img {
+    transform: none !important;
+    transition: opacity 0.2s ease !important;
+}
+
+.card:hover img,
+.product-card:hover img {
+    transform: none !important;
+    opacity: 1 !important;
+}
+
+/* GARANTIR l'interactivité de TOUS les champs de formulaire */
+input,
+textarea,
+select,
+button,
+.form-control,
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="checkbox"],
+input[type="radio"] {
+    pointer-events: auto !important;
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+    cursor: text !important;
+}
+
+input[type="checkbox"],
+input[type="radio"],
+button,
+.btn {
+    cursor: pointer !important;
+}
+
+textarea {
+    resize: vertical !important;
+}
